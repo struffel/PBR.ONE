@@ -18,6 +18,4 @@ The source lives in `/src`. [Three.js](https://threejs.org) is a regular depende
 - `bun install` installs the dependencies.
 - `bun run build` creates the deployable folder in `/dist`.
 - `bun run dev` rebuilds on every change and serves `/dist` at `http://localhost:8080`.
-- Alternatively, `docker compose up` starts the same setup in containers (main build on `:8080`, tests on `:8081`, website on `:8082`, docs on `:8083`). File change events from the host are not delivered to containers on some setups (e.g. Docker Desktop with WSL2). In that case use `REBUILD_INTERVAL=2 docker compose up` to rebuild every 2 seconds instead.
-
-To update Three.js, change its version in `package.json` and run `bun install`.
+- Alternatively, `docker compose up` starts the same setup in containers (main build on `:8080`, tests on `:8081`, website on `:8082`, docs on `:8083`). File change events from the host are not delivered to containers on some setups (e.g. Docker Desktop with WSL2). In that case use `REBUILD_INTERVAL=5 docker compose up` to rebuild every 5 seconds instead.
