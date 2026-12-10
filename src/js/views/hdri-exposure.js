@@ -141,7 +141,7 @@ function initializeScene(){
 	camera.position.z = 1;
 
 	renderer = new THREE.WebGLRenderer();
-	renderer.outputEncoding = CONSTANTS.encoding.sRGB;
+	renderer.outputColorSpace = CONSTANTS.encoding.sRGB;
 
 	
 

@@ -164,7 +164,7 @@ function updateScene(oldSceneConfiguration,newSceneConfiguration){
 				texture.loadingNote = loadingNote;
 				texture.wrapS = THREE.RepeatWrapping;
 				texture.wrapT = THREE.RepeatWrapping;
-				texture.encoding = CONSTANTS.encoding[newSceneConfiguration[`${mapName}_encoding`]];
+				texture.colorSpace = CONSTANTS.encoding[newSceneConfiguration[`${mapName}_encoding`]];
 				
 				// Apply additional settings to ensure that the maps actually have an effect
 				// (like setting the object color to white to avoid a color tint on the texture)
@@ -199,7 +199,7 @@ function updateScene(oldSceneConfiguration,newSceneConfiguration){
 		
 		if( oldSceneConfiguration[`${mapName}_encoding`] != newSceneConfiguration[`${mapName}_encoding`]){
 			if(mesh.material[CONSTANTS.mapNames[mapName]] != null){
-				mesh.material[CONSTANTS.mapNames[mapName]].encoding = CONSTANTS.encoding[newSceneConfiguration[`${mapName}_encoding`]];
+				mesh.material[CONSTANTS.mapNames[mapName]].colorSpace = CONSTANTS.encoding[newSceneConfiguration[`${mapName}_encoding`]];
 			}
 		}
 
@@ -280,7 +280,7 @@ function initializeScene(){
 
 	renderer = new THREE.WebGLRenderer();
 	renderer.toneMapping = CONSTANTS.toneMapping.filmic;
-	renderer.outputEncoding = CONSTANTS.encoding.sRGB;
+	renderer.outputColorSpace = CONSTANTS.encoding.sRGB;
 
 	mesh = new THREE.Mesh( new THREE.PlaneGeometry(1,1,1,1), new THREE.MeshPhysicalMaterial() );
 	mesh.material.transparent = true;

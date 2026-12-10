@@ -104,7 +104,7 @@ function initializeScene(){
 
 	// renderer
 	renderer = new THREE.WebGLRenderer();
-	renderer.outputEncoding = CONSTANTS.encoding.sRGB;
+	renderer.outputColorSpace = CONSTANTS.encoding.sRGB;
 
 	THREE_ACTIONS.updateSceneEnvironment("./media/env-placeholder.exr",scene,renderer);
 
