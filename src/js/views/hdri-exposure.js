@@ -1,5 +1,5 @@
 // IMPORTS
-import * as THREE from "../threejs/three.module.js";
+import * as THREE from "three";
 import * as MISC from '../common/misc.js';
 import * as BASE from "../common/base.js";
 import * as SCENE_CONFIGURATION from "../common/scene-configuration.js";
@@ -141,7 +141,7 @@ function initializeScene(){
 	camera.position.z = 1;
 
 	renderer = new THREE.WebGLRenderer();
-	renderer.outputEncoding = CONSTANTS.encoding.sRGB;
+	renderer.outputColorSpace = CONSTANTS.encoding.sRGB;
 
 	
 
